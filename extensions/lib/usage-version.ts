@@ -9,7 +9,7 @@
  *
  * Verified sets:
  * - per-turn delta: 3.2.0 (#1447), 3.2.1 (vibe/acp/agent.py `_usage` subtracts
- *   the prompt-start counters), 3.2.4 and 3.2.7 (same `_usage` implementation).
+ *   the prompt-start counters), 3.2.4, 3.2.7, and 3.2.8 (same `_usage` implementation).
  * - cumulative totals: 3.1.5 (measured on a live two-turn session).
  */
 export const PER_TURN_USAGE_VERSIONS: ReadonlySet<string> = new Set([
@@ -17,6 +17,7 @@ export const PER_TURN_USAGE_VERSIONS: ReadonlySet<string> = new Set([
   "3.2.1",
   "3.2.4",
   "3.2.7",
+  "3.2.8",
 ]);
 export const CUMULATIVE_USAGE_VERSIONS: ReadonlySet<string> = new Set(["3.1.5"]);
 

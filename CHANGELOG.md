@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Add Vibe `3.2.8` to the versions with per-turn usage results. Strict mode no
+  longer refuses this version before each prompt.
+
 ## [0.9.5] - 2026-12-22
 
 - Make `/vibe status refresh` and `/vibe login` refresh models through
