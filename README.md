@@ -30,6 +30,7 @@ Two independent reasons, useful separately:
 ## Requirements
 
 - Pi with extension support (this package declares `pi.extensions`).
+- Node.js 22.19.0 or newer.
 - Mistral Vibe installed, so `vibe-acp` is on `PATH`
   (`uv tool install mistral-vibe` or the official installer). uv installs into
   `%USERPROFILE%\.local\bin` on Windows and does not edit your shell, so add

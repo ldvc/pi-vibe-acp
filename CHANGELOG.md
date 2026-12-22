@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Update the Pi development packages to `1.11.0`. The minimum Node.js version is
+  now `22.19.0`.
+
 ## [0.9.5] - 2026-12-22
 
 - Make `/vibe status refresh` and `/vibe login` refresh models through

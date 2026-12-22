@@ -17,7 +17,7 @@
     "model-provider"
   ],
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=22.19.0"
   },
   "scripts": {
     "test": "node --import ./tests/resolve-hook.mjs --test tests/*.test.ts",
@@ -51,9 +51,9 @@
     "typebox": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-ai": "1.8.0",
-    "@earendil-works/pi-coding-agent": "1.8.0",
-    "@earendil-works/pi-tui": "1.8.0",
+    "@earendil-works/pi-ai": "1.11.0",
+    "@earendil-works/pi-coding-agent": "1.11.0",
+    "@earendil-works/pi-tui": "1.11.0",
     "@types/node": "^22.20.4",
     "typebox": "^1.4.7",
     "typescript": "^5.9.3"
