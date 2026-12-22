@@ -57,7 +57,9 @@ without setting `VIBE_ACP_BIN`. ACP launches directly, not through a shell, so
 
 - **Live model discovery**: models, supported thinking levels, and reported
   context limits are queried directly from `vibe-acp`, without sending a model
-  prompt. When a limit isn't reported, Pi uses the bundled model default.
+  prompt. Model discovery waits up to 3 seconds per model for a late
+  context-window update. When a limit isn't reported, Pi uses the bundled model
+  default.
 - **Warm ACP sessions**: consecutive turns in the same Pi conversation reuse
   the live `vibe-acp` session and send only the incremental delta, computing
   per-turn token deltas from Vibe's session-cumulative usage counters. A branch

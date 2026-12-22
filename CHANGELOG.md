@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Wait up to 3 seconds per model for a context-window update during discovery.
+  Vibe `3.2.8` can send this update after session creation.
+
 ## [0.9.5] - 2026-12-22
 
 - Make `/vibe status refresh` and `/vibe login` refresh models through

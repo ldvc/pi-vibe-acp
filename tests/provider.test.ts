@@ -209,6 +209,21 @@ for (const [behavior, secondaryWindow] of [
   }));
 }
 
+test("discoverVibeModels waits for a context window that arrives after 250ms", withTempDir(async (dir) => {
+  const reportPath = join(dir, "report.json");
+  const models = await discoverVibeModels({
+    cwd: dir,
+    command: process.execPath,
+    args: [FAKE_AGENT, "--behavior", "discovery-window", "--window-delay", "250", "--report", reportPath],
+  });
+  assert.deepEqual(models.map(({ id, contextWindow }) => [id, contextWindow]), [
+    ["fake-one", 400_000],
+    ["fake-two", 202_144],
+  ]);
+  const report = JSON.parse(readFileSync(reportPath, "utf8"));
+  assert.deepEqual(report.prompts, []);
+}));
+
 test("refreshVibeModelsInRegistry forces a fresh Vibe-only refresh and reports its models", async () => {
   const calls: Array<ModelsRefreshOptions | undefined> = [];
   const registry = {
